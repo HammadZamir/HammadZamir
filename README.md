@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=800&color=FF6B35&center=true&vCenter=true&multiline=true&width=650&height=100&lines=%E2%9A%A1+Crafting+digital+experiences+with+JavaScript;%F0%9F%8E%AF+Specializing+in+React+%26+Node.js;%F0%9F%92%BB+Building+scalable+web+applications;%F0%9F%9A%80+Always+exploring+new+technologies;%F0%9F%8E%A8+Code+is+my+canvas%2C+logic+is+my+brush" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=2800&pause=800&color=FF6B35&center=true&vCenter=true&multiline=true&width=760&height=115&lines=%E2%9A%A1+Building+intelligent+products+with+code+%26+AI;%F0%9F%92%BB+Engineering+with+React%2C+Next.js+%26+TypeScript;%F0%9F%A4%96+Integrating+LLMs%2C+APIs+%26+workflow+automation;%F0%9F%93%8A+Exploring+data%2C+machine+learning+%26+simulation;%F0%9F%9B%A1%EF%B8%8F+Interested+in+reliable+%26+safety-critical+software" alt="Typing SVG" />
 </div>
 
 <div align="center">
